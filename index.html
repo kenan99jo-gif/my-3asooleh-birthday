@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#10172d">
+  <title>A Letter For You</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&family=Cairo:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="sky" aria-hidden="true">
+    <div class="stars"></div>
+    <div class="moon"></div>
+    <div class="cloud cloud-one"></div>
+    <div class="cloud cloud-two"></div>
+    <div class="island island-left"><span class="island-lights"></span></div>
+    <div class="island island-right"><span class="island-lights"></span></div>
+  </div>
+
+  <main class="page">
+    <section class="intro" id="intro">
+      <div class="eyebrow">A LITTLE SOMETHING FOR YOU</div>
+      <h1>رسالة صغيرة، لعسوولتيي و عاالمي كلله</h1>
+      <p class="intro-note">في شيء حلو مستنيكِ...</p>
+      <button class="open-button" id="openLetter" type="button">
+        <span>افتحي رسالتك</span>
+        <span class="button-sparkle">✦</span>
+      </button>
+      <div class="hint">اضغطي هون لما تكوني مستعدة</div>
+    </section>
+
+    <section class="letter-wrap hidden" id="letterWrap" aria-live="polite">
+      <div class="letter-card">
+        <div class="letter-top">✦ &nbsp; A LETTER FOR YOU &nbsp; ✦</div>
+        <div class="small-heart">♡</div>
+        <h2>إلى خديجتي ام عيالي✨...</h2>
+        <div class="message" id="message"></div>
+        <div class="signature hidden" id="signature">
+          <span></span>
+          <strong>من كنان زوجك عسولك و ابو عيالك♡</strong>
+        </div>
+        <div class="letter-bottom">صنع بالحب و الهيام✨</div>
+      </div>
+      <button class="replay-button" id="replayLetter" type="button">اقرئيها مرة أخرى ↻</button>
+    </section>
+    <footer>some feelings deserve their own little universe ✧</footer>
+  </main>
+  <script src="script.js"></script>
+</body>
+</html>
